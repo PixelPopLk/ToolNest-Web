@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace the example URLs with your real GitHub Pages base URL before submitting. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/about.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/contact.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/privacy.html</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/word-counter.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/character-counter.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/age-calculator.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/percentage-calculator.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/date-calculator.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/case-converter.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/random-number-generator.html</loc></url>\n  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/tools/text-reverser.html</loc></url>\n</urlset>

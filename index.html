@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use free online tools from ToolNest. Count words, calculate percentages, find your age, convert text, and more. Fast, simple, and private.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>ToolNest – Free Online Tools & Calculators</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">T</span> ToolNest</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Home</a><a href="#all-tools">All tools</a><a href="about.html">About</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <span class="eyebrow">SIMPLE TOOLS. EVERYDAY SOLUTIONS.</span>
+    <h1>Useful tools for <span>everyday tasks.</span></h1>
+    <p>Free, easy-to-use online tools that help you get things done. No account required.</p>
+    <label class="search-wrap"><span class="sr-only">Search tools</span><span aria-hidden="true">⌕</span><input id="tool-search" type="search" placeholder="Search a tool..." autocomplete="off"></label>
+    <p class="search-hint" id="search-status" aria-live="polite">Choose a tool below to get started.</p>
+  </section>
+  <section class="content-section" id="all-tools">
+    <div class="section-heading"><div><span class="eyebrow">TOOL LIBRARY</span><h2>Explore free tools</h2></div><span class="muted">8 tools available</span></div>
+    <div class="tool-grid" id="tool-grid">
+      <a class="tool-card" data-search="word counter writing words" href="tools/word-counter.html"><span class="tool-icon violet">Aa</span><h3>Word Counter</h3><p>Count words, characters, and sentences in your text.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="character counter text length" href="tools/character-counter.html"><span class="tool-icon blue">#</span><h3>Character Counter</h3><p>Count characters with and without spaces.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="age calculator birthday date" href="tools/age-calculator.html"><span class="tool-icon orange">◷</span><h3>Age Calculator</h3><p>Calculate an age from a date of birth.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="percentage calculator math percent" href="tools/percentage-calculator.html"><span class="tool-icon green">%</span><h3>Percentage Calculator</h3><p>Find a percentage or calculate percentage change.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="date calculator days between dates" href="tools/date-calculator.html"><span class="tool-icon pink">▦</span><h3>Date Calculator</h3><p>Find the number of days between two dates.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="case converter uppercase lowercase text" href="tools/case-converter.html"><span class="tool-icon yellow">Aa</span><h3>Case Converter</h3><p>Change text to uppercase, lowercase, or title case.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="random number generator" href="tools/random-number-generator.html"><span class="tool-icon teal">⚄</span><h3>Random Number Generator</h3><p>Generate a random whole number in your range.</p><span class="card-link">Open tool <b>→</b></span></a>
+      <a class="tool-card" data-search="text reverser reverse words" href="tools/text-reverser.html"><span class="tool-icon lavender">↔</span><h3>Text Reverser</h3><p>Reverse the order of characters in your text.</p><span class="card-link">Open tool <b>→</b></span></a>
+    </div>
+    <p class="empty-state" id="empty-state" hidden>No tools match your search. Try another word.</p>
+  </section>
+  <section class="trust-strip"><div><strong>Free to use</strong><span>No subscription or account.</span></div><div><strong>Quick results</strong><span>Tools run in your browser.</span></div><div><strong>Privacy-minded</strong><span>Your input stays on your device.</span></div></section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">T</span> ToolNest</a><p>Helpful little tools for everyday tasks.</p><div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div><small>© <span data-year></span> ToolNest. All rights reserved.</small></footer>
+</body></html>
